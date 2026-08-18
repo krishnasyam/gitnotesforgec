@@ -1,0 +1,6 @@
+git init 
+touch g1 g2 
+ls
+git status
+git add g1
+git commit -m "this is the first file" g1
